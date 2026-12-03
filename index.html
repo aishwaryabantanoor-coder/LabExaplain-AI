@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LabExplain AI</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- PDF and image text-reading libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+  <!-- Your JavaScript file -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>🧪 LabExplain AI</h1>
+    <p>Understand your laboratory reports in simple language</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Upload Your Lab Report</h2>
+      <p>Choose a PDF or image of a laboratory report.</p>
+
+      <input
+        type="file"
+        id="fileInput"
+        accept=".pdf,image/*"
+      >
+
+      <p id="fileName">No file selected</p>
+
+      <div class="buttons">
+        <button id="useSampleBtn" type="button">
+          Try Sample Report
+        </button>
+
+        <button id="processBtn" type="button">
+          Explain My Report
+        </button>
+      </div>
+
+      <p id="statusMessage" role="status"></p>
+    </section>
+
+    <section class="panel" id="results">
+      <h2>Report Explanation</h2>
+
+      <label for="languageSelect">Choose language:</label>
+      <select id="languageSelect">
+        <option value="en">English</option>
+        <option value="kn">Kannada</option>
+        <option value="te">Telugu</option>
+      </select>
+
+      <div id="summaryContent">
+        Your explanation will appear here.
+      </div>
+
+      <h3>Test Results</h3>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Test</th>
+              <th>Result</th>
+              <th>Unit</th>
+              <th>Reference Range</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="resultsTableBody"></tbody>
+        </table>
+      </div>
+
+      <h3>Simple Explanations</h3>
+      <div id="explanationsContent"></div>
+
+      <h3>My Notes</h3>
+      <textarea
+        id="reviewText"
+        placeholder="Write your notes here..."
+      ></textarea>
+
+      <button id="saveReview" type="button">Save Notes</button>
+      <button id="downloadReport" type="button">Download Results</button>
+
+      <p id="medicalDisclaimer">
+        Educational information only. This tool does not diagnose
+        medical conditions. Discuss your report with a qualified
+        healthcare professional.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>LabExplain AI - Hackathon Project</p>
+  </footer>
+</body>
+</html>

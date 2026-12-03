@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f6fc;
+  color: #243047;
+}
+
+header {
+  background: #174b82;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+header h1 {
+  margin: 0 0 10px;
+}
+
+main {
+  width: 90%;
+  max-width: 950px;
+  margin: 25px auto;
+}
+
+.panel {
+  background: white;
+  padding: 25px;
+  margin-bottom: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button {
+  background: #1769aa;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  margin: 8px 5px 8px 0;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #104c80;
+}
+
+button:disabled {
+  background: #8799aa;
+  cursor: not-allowed;
+}
+
+#statusMessage {
+  color: #174b82;
+  font-weight: bold;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th,
+td {
+  border: 1px solid #d9e2ec;
+  padding: 11px;
+  text-align: left;
+}
+
+th {
+  background: #e8f1fa;
+}
+
+.normal {
+  color: #16713a;
+  font-weight: bold;
+}
+
+.review {
+  color: #a45a00;
+  font-weight: bold;
+}
+
+.explanation {
+  background: #f3f7fc;
+  border-left: 4px solid #1769aa;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 5px;
+}
+
+#medicalDisclaimer {
+  background: #fff7e6;
+  padding: 12px;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #64748b;
+}
+
+@media (max-width: 600px) {
+  main {
+    width: 94%;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+
+  button {
+    width: 100%;
+    margin-left: 0;
+  }
+}
